@@ -9,6 +9,9 @@ dependencies:
   - scipy
   - pandas
   - matplotlib
+  # minimum versions for security fixes (matplotlib dependencies)
+  - pillow>=13.0.0
+  - fonttools>=4.69.1
   - scikit-learn
   - pyyaml
   - ipython
