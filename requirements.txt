@@ -30,7 +30,7 @@ packaging==25.0
     #   scikit-optimize
 pandas==2.3.2
     # via -r requirements.in
-pillow==11.3.0
+pillow==13.0.0
     # via matplotlib
 pyaml==25.7.0
     # via scikit-optimize

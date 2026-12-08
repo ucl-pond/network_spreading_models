@@ -119,7 +119,7 @@ class ModelSelection:
             
     def plot_stuff(self, residuals, C, C_w):
     
-        cols = plt.cm.get_cmap('Dark2')
+        cols = plt.get_cmap('Dark2')
         
         fig, axes = plt.subplots(1, 3, figsize=(7,4), dpi=400)
         
